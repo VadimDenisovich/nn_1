@@ -1,0 +1,46 @@
+START lab_01_activation_functions.ipynb
+  cell 1
+  cell 2
+  cell 3
+  cell 4
+DONE lab_01_activation_functions.ipynb: 15.7s
+START lab_02_perceptron.ipynb
+  cell 1
+  cell 2
+  cell 3
+  cell 4
+  cell 5
+DONE lab_02_perceptron.ipynb: 3.7s
+START lab_03_mlp.ipynb
+  cell 1
+  cell 2
+  cell 3
+  cell 4
+DONE lab_03_mlp.ipynb: 4.8s
+START lab_04_optimizers_dropout.ipynb
+  cell 1
+  cell 2
+  cell 3
+  cell 4
+DONE lab_04_optimizers_dropout.ipynb: 16.1s
+START lab_05_cnn.ipynb
+  cell 1
+  cell 2
+  cell 3
+  cell 4
+  cell 5
+  cell 6
+DONE lab_05_cnn.ipynb: 38.0s
+START lab_06_time_series.ipynb
+  cell 1
+  cell 2
+  cell 3
+  cell 5
+  cell 6
+DONE lab_06_time_series.ipynb: 28.8s
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
